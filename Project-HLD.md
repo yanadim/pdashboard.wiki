@@ -6,3 +6,5 @@ The project is based on:
 * EJS
 * jest
 * Highcharts
+
+## Network Diagram
