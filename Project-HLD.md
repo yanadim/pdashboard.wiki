@@ -1,4 +1,4 @@
-# Project HLD
+# Project High Level Design
 
 The project is based on:
 * Nodejs
