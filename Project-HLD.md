@@ -1,10 +1,10 @@
 # Project High Level Design
 
 The project is based on:
-* Nodejs
-* Express
-* EJS
+* Nodejs - https://nodejs.org/en
+* Express - https://expressjs.com/
+* EJS - https://ejs.co/
 * jest
-* Highcharts
+* Highcharts - https://www.highcharts.com/
 
 ## Network Diagram
